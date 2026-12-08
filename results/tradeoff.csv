@@ -1,0 +1,11 @@
+agent_k,user_approval_rate,agent,final_median_size,final_pct_unique,baseline_pct_below_k,final_pct_below_k,pct_pushed_below_k,pct_served,avg_user_prompts
+2,0.500,history_aware_k2,9.000,5.860,0.000,26.650,26.650,99.291,0.115
+5,0.500,history_aware_k5,10.000,4.390,0.000,17.845,17.845,97.232,0.447
+10,0.500,history_aware_k10,13.000,3.905,0.000,15.390,15.390,93.598,1.022
+20,0.500,history_aware_k20,18.000,3.660,0.000,14.280,14.280,88.080,1.901
+50,0.500,history_aware_k50,23.000,3.380,0.000,13.750,13.750,78.591,3.420
+2,0.000,history_aware_k2_strict,9.000,0.000,0.000,25.165,25.165,98.396,0.000
+5,0.000,history_aware_k5_strict,10.000,0.000,0.000,0.000,0.000,94.246,0.000
+10,0.000,history_aware_k10_strict,16.000,0.000,0.000,0.000,0.000,86.846,0.000
+20,0.000,history_aware_k20_strict,25.000,0.000,0.000,0.000,0.000,74.342,0.000
+50,0.000,history_aware_k50_strict,52.000,0.000,0.000,0.000,0.000,50.973,0.000
