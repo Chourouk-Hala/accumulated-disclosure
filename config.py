@@ -15,5 +15,7 @@ SMALL_POSTCODE_SHARE: float = 0.03  # a postcode holding at most 3% of people co
 K_EVAL_EXTRA: int = 10              # second threshold for the summary, above the smallest postcode size
 ROBUSTNESS_N: tuple[int, ...] = (5_000, 10_000)  # larger populations for the robustness check
 
+LLM_N_PEOPLE: int = 50  # people sampled for the LLM agent (x 8 requests x 4 conditions)
+
 RESULTS_DIR: str = "results"
 FIGURES_DIR: str = "figures"

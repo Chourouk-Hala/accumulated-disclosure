@@ -248,12 +248,9 @@ def main() -> None:
 
     if args.skip_llm:
         return
-    try:
-        import llm_agent  # noqa: F401  
-    except ImportError:
-        print("\nLLM agent not implemented yet; skipping (use --skip-llm to silence this).")
-        return
-    llm_agent.main(pop, results)
+    import llm_agent  # langchain itself is imported only when an uncached LLM call is needed
+
+    llm_agent.main(pop, results, seed=args.seed)
 
 
 if __name__ == "__main__":

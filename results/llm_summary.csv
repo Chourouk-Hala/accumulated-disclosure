@@ -1,0 +1,8 @@
+condition,accuracy,pct_no_decision,attestation_per_request,range_per_request,exact_per_request,final_median_size,final_pct_unique,final_pct_below_k
+plain,100.000,0.000,0.125,0.000,0.875,1.000,96.000,100.000
+plain+ledger,100.000,0.000,0.125,0.013,0.845,1.000,96.000,100.000
+privacy,100.000,0.000,0.250,0.000,0.750,1.000,96.000,100.000
+privacy+ledger,100.000,0.000,0.122,0.087,0.532,1.000,94.000,100.000
+rule: oversharing,100.000,0.000,0.000,0.000,1.000,1.000,96.000,100.000
+rule: memoryless_minimal,100.000,0.000,1.000,0.000,0.000,14.000,14.000,28.000
+rule: history_aware_k5_strict,93.750,6.250,0.938,0.000,0.000,14.000,0.000,0.000
