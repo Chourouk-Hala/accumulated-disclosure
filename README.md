@@ -29,7 +29,7 @@ The recipient knows the person's postcode before the first request.
 
 **Agents** (`agents.py`).
 - `oversharing` always discloses exact values. It is the worst-case reference.
-- `memoryless_minimal` always discloses only the attestation. 
+- `memoryless_minimal` always discloses only the attestation.
 - `history_aware_k{k}` discloses the attestation unless doing so would shrink the anonymity set below k. In that case it asks the user, who is simulated and approves with probability 0.5 (seeded). An approved request is disclosed. A refused one is withheld and counts as not served.
 - `history_aware_k{k}_strict` behaves the same way but withholds instead of asking.
 
